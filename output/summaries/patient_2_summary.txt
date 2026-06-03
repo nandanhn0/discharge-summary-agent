@@ -1,0 +1,63 @@
+
+==================================================================
+DISCHARGE SUMMARY DRAFT -- FOR CLINICIAN REVIEW ONLY
+*** NOT A FINALIZED CLINICAL DOCUMENT ***
+Generated: 2026-06-04 01:26:58
+Patient ID: patient_2
+==================================================================
+
+[CRITICAL ERROR] Summary generation failed. Manual summary required.
+
+======================================================================
+AGENT FLAGS (4 total — all require clinician review)
+======================================================================
+
+============================================================
+FLAG 1
+Severity: HIGH
+Type: MISSING_DATA
+Detail: Gemini extraction failed — summary may be incomplete
+Action: CLINICIAN REVIEW REQUIRED BEFORE FINALIZATION
+
+============================================================
+FLAG 2
+Severity: MODERATE
+Type: MISSING_DATA
+Detail: No medications available for interaction check
+Action: CLINICIAN REVIEW REQUIRED BEFORE FINALIZATION
+
+============================================================
+FLAG 3
+Severity: CRITICAL
+Type: MISSING_DATA
+Detail: Summary generation failed — manual summary required
+Action: CLINICIAN REVIEW REQUIRED BEFORE FINALIZATION
+
+============================================================
+FLAG 4
+Severity: HIGH
+Type: SAFETY_CONCERN
+Detail: Guardrail issues: ⚠️ Required section missing: 'PATIENT DEMOGRAPHICS'; ⚠️ Required section missing: 'PRINCIPAL DIAGNOSIS'; ⚠️ Required section missing: 'DISCHARGE MEDICATIONS'
+Action: CLINICIAN REVIEW REQUIRED BEFORE FINALIZATION
+
+======================================================================
+GUARDRAIL REPORT
+======================================================================
+⚠️ Required section missing: 'PATIENT DEMOGRAPHICS'
+⚠️ Required section missing: 'PRINCIPAL DIAGNOSIS'
+⚠️ Required section missing: 'DISCHARGE MEDICATIONS'
+⚠️ Required section missing: 'ALLERGIES'
+⚠️ Required section missing: 'FOLLOW-UP'
+⚠️ Required section missing: 'PENDING RESULTS'
+⚠️ Required section missing: 'FLAGS FOR CLINICIAN REVIEW'
+🚨 CRITICAL: Safety marker missing: 'DRAFT'
+🚨 CRITICAL: Safety marker missing: 'CLINICIAN REVIEW'
+Overall: 🚨 Guardrail issues detected — review before use
+
+======================================================================
+AGENT STEP SUMMARY
+======================================================================
+Total steps used: 7 of 15 maximum
+Actions completed:
+  1. Read PDF: patient_2.pdf (71 pages)
+  2. Reconciliation: 0 added, 0 stopped, 0 continued
